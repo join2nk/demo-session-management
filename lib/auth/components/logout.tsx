@@ -1,7 +1,7 @@
 "use client";
-import React, { useActionState } from "react";
-import { logout } from "../../../app/google/redirect/action";
 import { Button } from "@/shadcn/components/ui/button";
+import { useActionState } from "react";
+import { logout } from "./logout.action";
 
 /**
  * Logout Component

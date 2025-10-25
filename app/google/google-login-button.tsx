@@ -1,12 +1,7 @@
 "use client";
 import { Button } from "@/shadcn/components/ui/button";
+import { GOOGLE_OAUTH_CONFIG } from "./GOOGLE_OAUTH_CONFIG";
 
-// Configuration for Google OAuth
-const GOOGLE_OAUTH_CONFIG = {
-  CLIENT_ID: process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID,
-  AUTH_URL: "https://accounts.google.com/o/oauth2/v2/auth",
-  SCOPE: "openid email profile",
-} as const;
 
 /**
  * Gets the appropriate redirect URI based on environment
